@@ -1,7 +1,7 @@
 # RAG hỏi đáp tài liệu tài chính dạng văn bản thuần (FastAPI + Qdrant + Streamlit, chạy cục bộ)
 
 Pipeline: file văn bản (.txt, .md; PDF có lớp text vẫn dùng được) -> đọc UTF-8 -> làm sạch -> chunk (800 ký tự, chồng lấn 150) -> embedding
-BAAI/bge-m3 (1024 chiều) -> Qdrant (cosine, top-k, ngưỡng 0.35) -> prompt + LLM Qwen2.5-7B (Ollama) -> câu trả lời kèm nguồn (tên file, số đoạn; với PDF là số trang).
+BAAI/bge-m3 (1024 chiều) -> Qdrant (cosine, top-k, ngưỡng 0.5) -> prompt + LLM Qwen2.5-7B/Qwen2.5-14B (Ollama) -> câu trả lời kèm nguồn (tên file, số đoạn; với PDF là số trang).
 
 Tham khảo kiến trúc: Alireza Parandeh, *Building Generative AI Services with FastAPI*.
 Khác với sách: embedder đa ngôn ngữ bge-m3, chunk theo dòng có chồng lấn, lưu số đoạn/trang, prompt chặn bịa số liệu,
