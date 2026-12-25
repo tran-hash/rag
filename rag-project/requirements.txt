@@ -1,0 +1,13 @@
+fastapi[standard]
+uvicorn
+aiofiles
+python-multipart
+pypdf
+python-docx
+qdrant-client
+transformers==4.57.6
+huggingface-hub<1.0
+torch
+loguru
+streamlit
+requests
