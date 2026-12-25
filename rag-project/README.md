@@ -23,8 +23,8 @@ Upload file .txt (UTF-8) ở thanh bên, bấm "Nạp tài liệu", đợi báo 
 
 ## Đánh giá
 Bộ thử nghiệm: báo cáo "Cập nhật Tình hình Kinh tế Việt Nam, tháng 12/2026" (Ngân hàng Thế giới), 18 câu.
-1. Nạp đúng một file PDF của báo cáo qua Streamlit.
-2. `python run.py 7b-ollama` (hoặc `14b-ollama`), kiểm tra http://localhost:8000/info
-
+1.`python run.py 7b-ollama` (hoặc `14b-ollama`), kiểm tra http://localhost:8000/info
+2.'streamlit run streamlit_app.py'
+3. Nạp đúng một file PDF của báo cáo qua Streamlit.
 Tham số mặc định: TOP_K=4, SCORE_THRESHOLD=0.5, chunk 800/150. Đổi bằng biến môi trường
 `TOP_K`, `SCORE_THRESHOLD`, `OLLAMA_MODEL`, `OLLAMA_URL`.
